@@ -1,10 +1,10 @@
 {
   "format": 1,
   "bootstrap": 1,
-  "version": "0.17.0",
-  "archive": "StackAttack_0_17_0_update.zip",
-  "size": 8365189,
-  "sha256": "66b49b5c4557577c838833b573fba6bda5586fcdf0a8d391a2818bfc41dd0c73",
+  "version": "0.17.1",
+  "archive": "StackAttack_0_17_1_update.zip",
+  "size": 8368445,
+  "sha256": "57dfc60cf2549fd9dc40a7171091cc3884a26f48df0e5bb5dcc6f11afce98ba9",
   "python_min": [
     3,
     9
